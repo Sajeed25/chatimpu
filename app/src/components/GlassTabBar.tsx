@@ -7,6 +7,7 @@ import type { BottomTabBarProps } from 'expo-router/tabs';
 import { Icon, Tap, Txt, type IconName } from '@/components/ui';
 import { motion, palette, radius, shadow, useTheme } from '@/theme';
 import { useT, type StringKey } from '@/i18n';
+import { usePrefs } from '@/store/prefs';
 
 const TABS: Record<string, { icon: IconName; active: IconName; label: StringKey }> = {
   feed: { icon: 'newspaper-outline', active: 'newspaper', label: 'tabFeed' },
@@ -25,6 +26,7 @@ export function useTabBarSpace() {
 
 export function GlassTabBar({ state, navigateToTab }: BottomTabBarProps) {
   const t = useTheme();
+  const teUi = usePrefs((st) => st.language) !== 'en';   // Indic labels need a size step up to stay legible
   const tr = useT();
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
@@ -51,7 +53,7 @@ export function GlassTabBar({ state, navigateToTab }: BottomTabBarProps) {
               <Tap key={r.key} onPress={() => navigateToTab(r.key)} accessibilityRole="tab" accessibilityState={{ selected: focused }} accessibilityLabel={tr(meta.label)}
                 style={{ width: itemW, alignItems: 'center', justifyContent: 'center', gap: 2 }}>
                 <Icon name={focused ? meta.active : meta.icon} size={23} color={fg} />
-                <Txt v="caption" color={fg} numberOfLines={1} style={{ fontSize: 11, lineHeight: 14 }}>{tr(meta.label)}</Txt>
+                <Txt v="label" color={fg} numberOfLines={1} style={{ fontSize: teUi ? 12.5 : 11.5, lineHeight: teUi ? 18 : 15 }}>{tr(meta.label)}</Txt>
               </Tap>
             );
           })}

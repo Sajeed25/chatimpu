@@ -11,11 +11,11 @@ const sizes: Record<Variant, { size: number; lh: number; kind: 'headline' | 'bod
   h1: { size: 30, lh: 36, kind: 'headline', ls: -0.4 },
   h2: { size: 24, lh: 30, kind: 'headline', ls: -0.2 },
   h3: { size: 19, lh: 25, kind: 'headline' },
-  title: { size: 16, lh: 22, kind: 'semibold' },
-  body: { size: 16, lh: 25, kind: 'body' },
-  bodySm: { size: 14, lh: 21, kind: 'body' },
-  caption: { size: 12.5, lh: 17, kind: 'body' },
-  label: { size: 13, lh: 17, kind: 'semibold', ls: 0.1 },
+  title: { size: 17, lh: 23, kind: 'semibold' },
+  body: { size: 17, lh: 26, kind: 'body' },
+  bodySm: { size: 15, lh: 22, kind: 'body' },
+  caption: { size: 13, lh: 18, kind: 'body' },
+  label: { size: 14, lh: 18, kind: 'semibold', ls: 0.1 },
   overline: { size: 11, lh: 14, kind: 'semibold', ls: 1.4, upper: true },
 };
 

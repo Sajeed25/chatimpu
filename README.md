@@ -22,14 +22,14 @@ designed for news and screen reading:
 
 | Role | Font | Why |
 |---|---|---|
-| Headlines, wordmark | **Ramabhadra** (original weight) | The popular Telugu headline face (OFL). It has one weight and is used unbolded: thickening it, in a font file or by the browser, closes the loops of letters such as ఆ, రె and ంపు. Headlines stand out by size (25 sp on news cards) and solid black, not weight. |
+| Headlines, wordmark | **Ramabhadra** (original weight) | The popular Telugu headline face (OFL). It has one weight and is used unbolded: thickening it, in a font file or by the browser, closes the loops of letters such as ఆ, రె and ంపు. Headlines stand out by size (27 sp on news cards) and solid black, not weight. |
 | Story text | **Ramabhadra** (regular) | Same family as the headlines at normal weight, so cards read as one voice |
 | Buttons, labels, tabs | **Hind Guntur** (500/600) | Indian Type Foundry UI family with real weights, so small Telugu UI text stays crisp |
 
 Each Telugu role gets its own size and line-height correction (`app/src/theme/fonts.ts`). Telugu letters
 sit small inside their line, so Telugu is set a step larger than English, for older readers and low vision.
-On news cards headlines are 25 sp in solid black and the 60-word text is 19 sp with ~1.75× line spacing
-(English: 25 / 18 sp). The photo keeps at least 32% of the screen; a longer summary gets "Read full story".
+On news cards headlines are 27 sp in solid black and the 60-word text is 20.5 sp with ~1.7× line spacing
+(English: 26 / 19 sp). The photo keeps at least 32% of the screen; a longer summary gets "Read full story".
 English uses Playfair Display + Inter. The CMS, reporter portal and website use the same faces and switch
 off browser fake-bold (`font-synthesis`).
 

@@ -104,11 +104,11 @@ export const STORIES: Story[] = [
     src: 'Chatimpu Tech', min: 410, trending: true, r: [1210, 330, 2, 6], c: 97, sh: 1480,
     en: {
       headline: 'Begumpet startup\'s Telugu voice assistant answers crop questions for 60,000 farmers',
-      summary: 'A Begumpet-based startup has built a Telugu voice assistant that lets farmers ask about pests, fertiliser doses and market prices by simply calling a toll-free number. More than 60,000 farmers across nine districts have used it since June, asking around 4,000 questions a day. The founders say answers are reviewed by agricultural scientists every week. They now plan to add Kannada and Marathi support before the rabi season.',
+      summary: 'A Begumpet-based startup has built a Telugu voice assistant that lets farmers ask about pests, fertiliser doses and market prices by simply calling a toll-free number. More than 60,000 farmers across nine districts have used it in the last six months, asking around 4,000 questions a day. The founders say answers are reviewed by agricultural scientists every week. They now plan to add Kannada and Marathi support before the rabi season.',
     },
     te: {
       headline: '60 వేల మంది రైతులకు బేగంపేట స్టార్టప్ తెలుగు వాయిస్ అసిస్టెంట్ సమాధానాలు',
-      summary: 'టోల్‌ఫ్రీ నంబర్‌కు కాల్ చేసి పురుగులు, ఎరువుల మోతాదు, మార్కెట్ ధరల గురించి తెలుగులో అడిగే వాయిస్ అసిస్టెంట్‌ను బేగంపేటకు చెందిన ఓ స్టార్టప్ రూపొందించింది. జూన్ నుంచి తొమ్మిది జిల్లాల్లో 60 వేల మందికి పైగా రైతులు దీన్ని ఉపయోగించారు. రోజుకు సుమారు 4,000 ప్రశ్నలు వస్తున్నాయి. సమాధానాలను ప్రతి వారం వ్యవసాయ శాస్త్రవేత్తలు సమీక్షిస్తారని వ్యవస్థాపకులు చెప్పారు. రబీ సీజన్‌కు ముందే కన్నడ, మరాఠీ భాషలను జోడించాలని యోచిస్తున్నారు.',
+      summary: 'టోల్‌ఫ్రీ నంబర్‌కు కాల్ చేసి పురుగులు, ఎరువుల మోతాదు, మార్కెట్ ధరల గురించి తెలుగులో అడిగే వాయిస్ అసిస్టెంట్‌ను బేగంపేటకు చెందిన ఓ స్టార్టప్ రూపొందించింది. గత ఆరు నెలల్లో తొమ్మిది జిల్లాల్లో 60 వేల మందికి పైగా రైతులు దీన్ని ఉపయోగించారు. రోజుకు సుమారు 4,000 ప్రశ్నలు వస్తున్నాయి. సమాధానాలను ప్రతి వారం వ్యవసాయ శాస్త్రవేత్తలు సమీక్షిస్తారని వ్యవస్థాపకులు చెప్పారు. రబీ సీజన్‌కు ముందే కన్నడ, మరాఠీ భాషలను జోడించాలని యోచిస్తున్నారు.',
     },
   }),
   mk({
@@ -239,12 +239,12 @@ export const STORIES: Story[] = [
     id: 'vsp-port-record', cat: 'business', st: 'ap', d: 'vsp', m: 'vsp-gjw', v: 'v-pdk', lat: 17.69, lng: 83.25,
     src: 'Chatimpu Business', min: 200, r: [620, 110, 2, 5], c: 28, sh: 290,
     en: {
-      headline: 'Visakhapatnam port handles record 7.4 million tonnes in October on steel and container surge',
-      summary: 'Visakhapatnam port handled a record 7.4 million tonnes of cargo in October, up 11 percent from a year earlier, driven by higher steel exports and a jump in container traffic at the outer harbour. Officials credited faster berthing after the deepening of two channels. The port expects to cross 80 million tonnes this financial year. Gajuwaka transporters say the surge has added nearly 1,500 truck trips a day.',
+      headline: 'Visakhapatnam port handles record 7.4 million tonnes in a month on steel and container surge',
+      summary: 'Visakhapatnam port handled a record 7.4 million tonnes of cargo last month, up 11 percent from a year earlier, driven by higher steel exports and a jump in container traffic at the outer harbour. Officials credited faster berthing after the deepening of two channels. The port expects to cross 80 million tonnes this financial year. Gajuwaka transporters say the surge has added nearly 1,500 truck trips a day.',
     },
     te: {
-      headline: 'అక్టోబర్‌లో రికార్డు స్థాయిలో 74 లక్షల టన్నుల సరుకు రవాణా చేసిన విశాఖ పోర్టు',
-      summary: 'ఉక్కు ఎగుమతులు పెరగడం, ఔటర్ హార్బర్‌లో కంటైనర్ రాకపోకలు పుంజుకోవడంతో అక్టోబర్‌లో విశాఖపట్నం పోర్టు రికార్డు స్థాయిలో 74 లక్షల టన్నుల సరుకును నిర్వహించింది. ఇది గతేడాది కంటే 11 శాతం అధికం. రెండు ఛానళ్ల లోతు పెంచడంతో బెర్తింగ్ వేగవంతమైందని అధికారులు తెలిపారు. ఈ ఆర్థిక సంవత్సరంలో 8 కోట్ల టన్నులు దాటుతామని పోర్టు అంచనా. దీంతో రోజుకు దాదాపు 1,500 అదనపు లారీ ట్రిప్పులు పెరిగాయని గాజువాక ట్రాన్స్‌పోర్టర్లు చెబుతున్నారు.',
+      headline: 'ఒక్క నెలలో రికార్డు స్థాయిలో 74 లక్షల టన్నుల సరుకు రవాణా చేసిన విశాఖ పోర్టు',
+      summary: 'ఉక్కు ఎగుమతులు పెరగడం, ఔటర్ హార్బర్‌లో కంటైనర్ రాకపోకలు పుంజుకోవడంతో గత నెలలో విశాఖపట్నం పోర్టు రికార్డు స్థాయిలో 74 లక్షల టన్నుల సరుకును నిర్వహించింది. ఇది గతేడాది కంటే 11 శాతం అధికం. రెండు ఛానళ్ల లోతు పెంచడంతో బెర్తింగ్ వేగవంతమైందని అధికారులు తెలిపారు. ఈ ఆర్థిక సంవత్సరంలో 8 కోట్ల టన్నులు దాటుతామని పోర్టు అంచనా. దీంతో రోజుకు దాదాపు 1,500 అదనపు లారీ ట్రిప్పులు పెరిగాయని గాజువాక ట్రాన్స్‌పోర్టర్లు చెబుతున్నారు.',
     },
   }),
   mk({
@@ -263,12 +263,12 @@ export const STORIES: Story[] = [
     id: 'vsp-it-campus', cat: 'jobs', st: 'ap', d: 'vsp', m: 'vsp-msp', lat: 17.78, lng: 83.38,
     src: 'Chatimpu Business', min: 430, trending: true, r: [1880, 240, 5, 30], c: 260, sh: 3100, vw: 54000,
     en: {
-      headline: 'New Rushikonda IT campus to hire 2,000 freshers; first recruitment drive on November 28',
-      summary: 'A global IT services company will open a 3.2-lakh-square-foot campus at the Rushikonda IT park early next year and plans to hire 2,000 freshers in the first phase. The first campus recruitment drive will be held on November 28 for 2025 and 2026 graduates in engineering, BSc and BCA. Starting salaries are expected between ₹3.6 and ₹4.5 lakh a year. Applications open on the company\'s careers portal this week.',
+      headline: 'New Rushikonda IT campus to hire 2,000 freshers; first recruitment drive this Saturday',
+      summary: 'A global IT services company will open a 3.2-lakh-square-foot campus at the Rushikonda IT park in the coming months and plans to hire 2,000 freshers in the first phase. The first campus recruitment drive will be held this Saturday for recent graduates in engineering, BSc and BCA. Starting salaries are expected between ₹3.6 and ₹4.5 lakh a year. Applications open on the company\'s careers portal this week.',
     },
     te: {
-      headline: 'రుషికొండ కొత్త ఐటీ క్యాంపస్‌లో 2,000 మంది ఫ్రెషర్లకు ఉద్యోగాలు: 28న తొలి నియామక డ్రైవ్',
-      summary: 'ఓ గ్లోబల్ ఐటీ సేవల సంస్థ వచ్చే ఏడాది ప్రారంభంలో రుషికొండ ఐటీ పార్క్‌లో 3.2 లక్షల చదరపు అడుగుల క్యాంపస్‌ను ప్రారంభించనుంది. తొలి దశలో 2,000 మంది ఫ్రెషర్లను నియమించుకోనుంది. 2025, 2026లో ఇంజనీరింగ్, బీఎస్సీ, బీసీఏ పూర్తి చేసిన వారి కోసం నవంబర్ 28న మొదటి నియామక డ్రైవ్ జరుగుతుంది. ప్రారంభ వేతనం ఏడాదికి ₹3.6 నుంచి ₹4.5 లక్షల వరకు ఉంటుందని అంచనా. ఈ వారమే కంపెనీ కెరీర్స్ పోర్టల్‌లో దరఖాస్తులు ప్రారంభమవుతాయి.',
+      headline: 'రుషికొండ కొత్త ఐటీ క్యాంపస్‌లో 2,000 మంది ఫ్రెషర్లకు ఉద్యోగాలు: ఈ శనివారం తొలి నియామక డ్రైవ్',
+      summary: 'ఓ గ్లోబల్ ఐటీ సేవల సంస్థ రాబోయే నెలల్లో రుషికొండ ఐటీ పార్క్‌లో 3.2 లక్షల చదరపు అడుగుల క్యాంపస్‌ను ప్రారంభించనుంది. తొలి దశలో 2,000 మంది ఫ్రెషర్లను నియమించుకోనుంది. ఇటీవల ఇంజనీరింగ్, బీఎస్సీ, బీసీఏ పూర్తి చేసిన వారి కోసం ఈ శనివారం మొదటి నియామక డ్రైవ్ జరుగుతుంది. ప్రారంభ వేతనం ఏడాదికి ₹3.6 నుంచి ₹4.5 లక్షల వరకు ఉంటుందని అంచనా. ఈ వారమే కంపెనీ కెరీర్స్ పోర్టల్‌లో దరఖాస్తులు ప్రారంభమవుతాయి.',
     },
   }),
   mk({
@@ -287,12 +287,12 @@ export const STORIES: Story[] = [
     id: 'vsp-plastic-ban', cat: 'politics', st: 'ap', d: 'vsp', m: 'vsp-msp', v: 'v-rkb', lat: 17.72, lng: 83.33,
     src: 'Citizen Reporter', min: 700, reporter: { name: 'K. Ravi Teja', verified: true, citizen: true }, r: [960, 120, 10, 70], c: 175, sh: 880,
     en: {
-      headline: 'GVMC bans single-use plastic on Vizag beaches from December 1; ₹5,000 fine for vendors',
-      summary: 'The Greater Visakhapatnam Municipal Corporation has passed a resolution banning single-use plastic bags, cups and straws along the 30-km beach stretch from RK Beach to Bheemunipatnam from December 1. Vendors found violating the rule will be fined ₹5,000 for a first offence. GVMC will distribute 50,000 cloth bags to stall owners and install water ATMs at eight points. Volunteers collected 3.8 tonnes of plastic at last week\'s cleanup drive.',
+      headline: 'GVMC bans single-use plastic on Vizag beaches from next month; ₹5,000 fine for vendors',
+      summary: 'The Greater Visakhapatnam Municipal Corporation has passed a resolution banning single-use plastic bags, cups and straws along the 30-km beach stretch from RK Beach to Bheemunipatnam from the 1st of next month. Vendors found violating the rule will be fined ₹5,000 for a first offence. GVMC will distribute 50,000 cloth bags to stall owners and install water ATMs at eight points. Volunteers collected 3.8 tonnes of plastic at last week\'s cleanup drive.',
     },
     te: {
-      headline: 'డిసెంబర్ 1 నుంచి విశాఖ బీచ్‌లలో సింగిల్ యూజ్ ప్లాస్టిక్ నిషేధం: వ్యాపారులకు ₹5,000 జరిమానా',
-      summary: 'ఆర్‌కే బీచ్ నుంచి భీమునిపట్నం వరకు 30 కి.మీ. తీరంలో డిసెంబర్ 1 నుంచి సింగిల్ యూజ్ ప్లాస్టిక్ సంచులు, కప్పులు, స్ట్రాలను నిషేధిస్తూ జీవీఎంసీ తీర్మానం చేసింది. నిబంధన ఉల్లంఘించిన వ్యాపారులకు తొలిసారి ₹5,000 జరిమానా విధిస్తారు. స్టాల్ యజమానులకు 50 వేల గుడ్డ సంచులు పంపిణీ చేసి, ఎనిమిది చోట్ల వాటర్ ఏటీఎంలు ఏర్పాటు చేస్తారు. గత వారం శుభ్రత కార్యక్రమంలో వాలంటీర్లు 3.8 టన్నుల ప్లాస్టిక్ సేకరించారు.',
+      headline: 'వచ్చే నెల నుంచి విశాఖ బీచ్‌లలో సింగిల్ యూజ్ ప్లాస్టిక్ నిషేధం: వ్యాపారులకు ₹5,000 జరిమానా',
+      summary: 'ఆర్‌కే బీచ్ నుంచి భీమునిపట్నం వరకు 30 కి.మీ. తీరంలో వచ్చే నెల 1వ తేదీ నుంచి సింగిల్ యూజ్ ప్లాస్టిక్ సంచులు, కప్పులు, స్ట్రాలను నిషేధిస్తూ జీవీఎంసీ తీర్మానం చేసింది. నిబంధన ఉల్లంఘించిన వ్యాపారులకు తొలిసారి ₹5,000 జరిమానా విధిస్తారు. స్టాల్ యజమానులకు 50 వేల గుడ్డ సంచులు పంపిణీ చేసి, ఎనిమిది చోట్ల వాటర్ ఏటీఎంలు ఏర్పాటు చేస్తారు. గత వారం శుభ్రత కార్యక్రమంలో వాలంటీర్లు 3.8 టన్నుల ప్లాస్టిక్ సేకరించారు.',
     },
   }),
   mk({

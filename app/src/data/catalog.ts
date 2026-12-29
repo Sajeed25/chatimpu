@@ -91,7 +91,7 @@ export const ALERTS: LocalAlert[] = [
     detail: { en: '4 AM – 10 AM. Use Siripuram route', te: 'ఉదయం 4 – 10. సిరిపురం మార్గం వాడండి' } },
   { id: 'al-6', kind: 'jobs', districtId: 'vsp', mandalId: 'vsp-msp', lat: 17.78, lng: 83.38, severity: 'info', startsAt: inH(300),
     title: { en: 'IT recruitment drive — 2,000 freshers', te: 'ఐటీ నియామక డ్రైవ్ — 2,000 ఫ్రెషర్లు' },
-    detail: { en: 'Nov 28, Rushikonda IT Park', te: 'నవంబర్ 28, రుషికొండ ఐటీ పార్క్' } },
+    detail: { en: 'This Saturday, Rushikonda IT Park', te: 'ఈ శనివారం, రుషికొండ ఐటీ పార్క్' } },
   { id: 'al-7', kind: 'power', districtId: 'wgl', mandalId: 'wgl-hnk', lat: 18.0, lng: 79.56, severity: 'info', startsAt: inH(26),
     title: { en: 'Power shutdown in Subedari', te: 'సుబేదారిలో విద్యుత్ నిలిపివేత' },
     detail: { en: 'Thu 9 AM – 12 PM, line shifting', te: 'గురు ఉదయం 9 – 12, లైన్ మార్పు' } },

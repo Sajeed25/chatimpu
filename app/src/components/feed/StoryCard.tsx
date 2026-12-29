@@ -44,8 +44,8 @@ export function StoryCard({ story, width, height, topInset, bottomInset, speakin
    * is set a step larger than English). Headline: one solid colour, regular weight, never synthetic bold.
    */
   const te = txt.lang !== 'en';
-  const headStyle = { fontSize: te ? 25 : 25, lineHeight: te ? 40 : 31, color: t.dark ? '#FFFFFF' : '#000000' };
-  const bodyStyle = { fontSize: te ? 19 : 18, lineHeight: te ? 33 : 28, color: t.dark ? '#E6E6E6' : '#1A1A1A' };
+  const headStyle = { fontSize: te ? 27 : 26, lineHeight: te ? 44 : 33, color: t.dark ? '#FFFFFF' : '#000000' };
+  const bodyStyle = { fontSize: te ? 20.5 : 19, lineHeight: te ? 35 : 30, color: t.dark ? '#E6E6E6' : '#1A1A1A' };
   const lineH = bodyStyle.lineHeight;
   const [fullH, setFullH] = useState(0);        // natural height of the whole summary
   const [shownH, setShownH] = useState(0);      // summary height as currently rendered
@@ -109,7 +109,7 @@ export function StoryCard({ story, width, height, topInset, bottomInset, speakin
           <Txt v="caption" muted numberOfLines={1} style={{ flexShrink: 0 }}>· {timeAgo(story.publishedAt, tr)}</Txt>
         </View>
 
-        <Txt v="h2" lang={txt.lang} numberOfLines={3} style={headStyle}>{txt.headline}</Txt>
+        <Txt v="h2" lang={txt.lang} numberOfLines={4} style={headStyle}>{txt.headline}</Txt>
         <View style={{ width: 36, height: 2, backgroundColor: t.colors.accent, marginVertical: 12, borderRadius: 1 }} />
         <Txt v="body" lang={txt.lang} numberOfLines={lines} onLayout={(e) => measureShown(e.nativeEvent.layout.height)} style={bodyStyle}>{txt.summary}</Txt>
         {truncated && (

@@ -114,6 +114,6 @@ export const lineHeightScale = (lang: LangCode, kind: 'headline' | 'body' | 'sem
  */
 export function sizeScale(lang: LangCode, kind: 'headline' | 'body' | 'semibold') {
   if (lang === 'en') return 1;
-  if (lang === 'te') return kind === 'headline' ? 1.04 : kind === 'body' ? 1.1 : 1.02;
+  if (lang === 'te') return kind === 'headline' ? 1.08 : kind === 'body' ? 1.14 : 1.04;
   return kind === 'headline' ? 0.86 : 0.94;
 }
