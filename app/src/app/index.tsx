@@ -42,8 +42,8 @@ export default function Splash() {
         <Animated.View style={em}><Emblem size={168} /></Animated.View>
       </View>
       <Animated.View entering={FadeInDown.delay(450).springify().damping(16)} style={{ alignItems: 'center', marginTop: 18 }}>
-        <Wordmark size={46} />
-        <Txt lang="en" style={{ fontFamily: 'Inter_700Bold', fontSize: 14, lineHeight: 18, color: palette.redDeep, letterSpacing: 0.4, marginTop: -6 }}>www.{APP.domain}</Txt>
+        <Wordmark size={54} />
+        <Txt lang="en" style={{ fontFamily: 'Inter_700Bold', fontSize: 16, lineHeight: 20, color: palette.redDeep, letterSpacing: 0.4, marginTop: -6 }}>www.{APP.domain}</Txt>
       </Animated.View>
       <Animated.View entering={FadeIn.delay(850).duration(600)}>
         <Txt v="bodySm" color={palette.slate} style={{ marginTop: 18 }}>{tr('tagline')}</Txt>
